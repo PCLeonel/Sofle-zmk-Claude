@@ -12,8 +12,8 @@ layers:
   - '8'
   - '9'
   - '0'
-  - '-'
-  - ESC
+  - '='
+  - Alt+Tab
   - Q
   - W
   - E
@@ -24,8 +24,8 @@ layers:
   - I
   - O
   - P
-  - BSPC
-  - TAB
+  - '-'
+  - LCTRL
   - {t: A, h: LGUI}
   - {t: S, h: LALT}
   - {t: D, h: LCTRL}
@@ -37,7 +37,7 @@ layers:
   - {t: L, h: LALT}
   - {t: ;, h: RGUI}
   - ''''
-  - LSHFT
+  - ç
   - Z
   - X
   - C
@@ -50,7 +50,7 @@ layers:
   - ','
   - .
   - /
-  - RSHFT
+  - Caps Word
   - LGUI
   - LALT
   - {t: TAB, h: MOUSE}
@@ -60,7 +60,7 @@ layers:
   - {t: BSPC, h: FUN}
   - {t: DEL, h: MEDIA}
   - RALT
-  - RGUI
+  - Recorte tela
   COLEMAK:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -135,7 +135,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ESC
   - Q
   - W
   - E
@@ -146,7 +146,7 @@ layers:
   - I
   - O
   - P
-  - {t: ▽, type: trans}
+  - BSPC
   - TAB
   - A
   - S
@@ -159,7 +159,7 @@ layers:
   - L
   - ;
   - ''''
-  - {t: ▽, type: trans}
+  - LSHFT
   - Z
   - X
   - C
@@ -172,7 +172,7 @@ layers:
   - ','
   - .
   - /
-  - {t: ▽, type: trans}
+  - RSHFT
   - LCTRL
   - LALT
   - ESC
@@ -611,9 +611,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [39, 40]
-  k: ç
-  l: [QWERTY, COLEMAK]
 - p: [37, 38]
   k: ã
   l: [QWERTY, COLEMAK]
@@ -622,7 +619,4 @@ combos:
   l: [QWERTY, COLEMAK]
 - p: [45, 46]
   k: ão
-  l: [QWERTY, COLEMAK]
-- p: [54, 55]
-  k: Caps Word
   l: [QWERTY, COLEMAK]

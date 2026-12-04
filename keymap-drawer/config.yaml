@@ -25,6 +25,8 @@ parse_config:
     "&lit_sqt": "'"
     "&lit_dqt": '"'
     "&kp RA(COMMA)": "ç"
+    "&kp LA(TAB)": "Alt+Tab"
+    "&kp LG(LS(S))": "Recorte tela"
     "&caps_word": "Caps Word"
     "&tog GAME": "GAME on/off"
     "&tog COLEMAK": "Colemak on/off"

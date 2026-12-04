@@ -15,6 +15,25 @@ O layout foi pensado para **português + inglês** com o sistema em **US-Interna
 |---|---|---|---|---|
 | **Espaço** / segurar = SYM | **Backspace** / segurar = FUN | **Del** / segurar = MÍDIA | AltGr | Win |
 
+Win e Alt ficam nas pontas porque o Menu Iniciar e o menu Alt precisam da tecla sozinha (o home row mod não serve para isso).
+Ponta direita = **Win+Shift+S** (recorte de tela).
+
+## Bordas (dedo mínimo)
+
+Sem teclas duplicadas: cada tecla da borda tem uma função que não existe em outro lugar.
+
+| Posição | Tecla |
+|---|---|
+| Esquerda, 2ª fileira | **Alt+Tab** (volta para a janela anterior) |
+| Esquerda, fileira do meio | **Ctrl** comum, para Ctrl+C/V/Z com uma mão enquanto a outra está no mouse |
+| Esquerda, embaixo | **ç** (com Shift: Ç) |
+| Direita, fileira de números | `=` |
+| Direita, 2ª fileira | `-` (hífen) |
+| Direita, fileira do meio | `'` (acento agudo / aspas) |
+| Direita, embaixo | **Caps Word** |
+
+No modo GAME as bordas voltam a ser Esc, Tab, Shift e Backspace.
+
 Regra geral: segure com um polegar e use a camada com a outra mão. Toque e logo depois segure para **repetir** a tecla (Backspace, Espaço...).
 
 ## Camadas
@@ -34,12 +53,12 @@ Regra geral: segure com um polegar e use a camada com a outra mão. Toque e logo
 ## Português (US-Internacional)
 
 - Acentos normais: `'` + `e` = é, `` ` `` + `a` = à, `^` + `e` = ê, `~` + `a` = ã
+- **ç** tem tecla própria (canto inferior esquerdo).
 - **Combos** (duas teclas juntas, nas camadas de digitação):
-  - `C`+`V` → **ç** (com Shift: Ç)
   - `Z`+`X` → **ã**
   - `,`+`.` → **õ**
   - `M`+`,` → **ão**
-  - Enter + Espaço (polegares) → **Caps Word**: maiúsculas até o fim da palavra
+- **Caps Word** (canto inferior direito): maiúsculas até o fim da palavra.
 - Na camada SYM, `` ` ~ ^ ' " `` saem sozinhos (sem esperar a próxima letra), o que ajuda no terminal e em código.
 
 ## Knobs
